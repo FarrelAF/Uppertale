@@ -52,9 +52,14 @@ python main.py                    # [sesuaikan]
 
 ```
 uppertale/
-├── assets/        # sprites, audio, fonts
-├── src/           # game source code
-├── docs/          # screenshots and documentation
+├── monoBleedingEdge/        
+├── Uppertales_BurstDebugInformation_DoNotShip/         
+├── Uppertales_Data 
+├── UnityCrashHandler64
+├── UnityPlayer.dll 
+├── Uppertale Trailer 
+├── Uppertales 
+├── Uppertales-icon-103
 └── README.md
 ```
 
@@ -69,13 +74,9 @@ uppertale/
 - [ ] Story progression
 - [ ] Save system
 
-## What I Learned
-
-`[opsional tapi sangat disarankan: 2-3 kalimat tentang tantangan terbesar, mis. membuat pola serangan, collision detection, atau mengatur state pertarungan]`
-
 ## Disclaimer
 
-Uppertale is an unofficial, non-commercial fan project and is not affiliated with or endorsed by Toby Fox. *Undertale*, its characters, music, and related assets belong to their respective owners. `[jika memakai aset asli, jelaskan; jika membuat sendiri, tulis "All assets in this repository were created by me."]`
+Uppertale is an unofficial, non-commercial fan project and is not affiliated with or endorsed by Toby Fox. *Undertale*, its characters, music, and related assets belong to their respective owners. 
 
 ## License
 
