@@ -4,7 +4,7 @@ A fan-made **Undertale** remake, rebuilt from scratch as a game development lear
 
 > **Status:** Early prototype. Currently features a single boss fight against **Undyne the Undying**.
 
-[**Play on itch.io**](https://fgsstudio.itch.io/uppertale) [**Gameplay video**](https://youtu.be/s-GdxjPJRm0)
+[**Play on itch.io**](https://fgsstudio.itch.io/uppertale)   [**Gameplay video**](https://youtu.be/s-GdxjPJRm0)
 
 ## About
 
@@ -14,9 +14,8 @@ Uppertale recreates the core feel of Undertale's battle system: dodge attacks in
 
 - Boss battle against Undyne the Undying
 - Soul-dodging combat inside a battle box
-- Turn-based action menu (Fight / Act / Item / Mercy) `[sesuaikan dengan yang sudah ada]`
-- Attack patterns for the boss `[jelaskan singkat, mis. spear rain, directional shields]`
-- `[fitur lain: musik, efek suara, animasi, dll.]`
+- Turn-based action menu (Fight / Act / Item / Mercy)
+- Attack patterns for the boss
 
 ## Controls
 
@@ -25,28 +24,6 @@ Uppertale recreates the core feel of Undertale's battle system: dodge attacks in
 | Arrow keys | Move the soul |
 | Enter | Confirm |
 | Shift | Cancel |
-
-`[ganti dengan kontrol yang sebenarnya]`
-
-## Getting Started
-
-### Requirements
-
-- `[mis. Python 3.11+ dan Pygame / Godot 4 / Unity 2022]`
-
-### Run locally
-
-```bash
-# clone the repository
-git clone https://github.com/USERNAME/uppertale.git
-cd uppertale
-
-# install dependencies
-pip install -r requirements.txt   # [sesuaikan]
-
-# run the game
-python main.py                    # [sesuaikan]
-```
 
 ## Project Structure
 
@@ -62,8 +39,6 @@ uppertale/
 ├── Uppertales-icon-103
 └── README.md
 ```
-
-`[sesuaikan dengan struktur repo-mu]`
 
 ## Roadmap
 
